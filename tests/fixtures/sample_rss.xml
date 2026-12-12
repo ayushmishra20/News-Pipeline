@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Sample Tech Feed</title>
+    <item>
+      <title>Acme AI raises $50M Series B led by Sequoia Capital</title>
+      <link>https://example.com/news/acme-series-b?utm_source=rss&amp;utm_medium=feed</link>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Enterprise AI startup &lt;strong&gt;Acme AI&lt;/strong&gt; announced a $50M Series B round led by Sequoia Capital to expand its inference platform.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Jane Smith joins CloudScale as Chief Technology Officer</title>
+      <link>https://example.com/news/jane-smith-cto?ref=homepage</link>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>&lt;nav&gt;Menu&lt;/nav&gt;&lt;p&gt;Former Stripe engineering VP Jane Smith has been named CTO at CloudScale.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
